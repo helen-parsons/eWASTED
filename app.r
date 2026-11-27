@@ -26,7 +26,7 @@ ui <- fluidPage(
     h4("Instructions for use"),
     tags$ol(
       tags$li("Save your responses as a CSV file so that the responses scored as 0 (leftmost response) to 4 (rightmost response)"),
-      tags$li("Click 'Score Data' to compute the WASTED scores."),
+      tags$li("Upload the CSV to the app and then click 'Score Data' to compute the WASTED scores."),
       tags$li("Download the results. The scores will be the same rows as in your CSV file with 0 being most fatigue/least energy and 100 as least fatigue/most energy")
     ),
     tags$hr(),
