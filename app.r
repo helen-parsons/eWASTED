@@ -27,7 +27,7 @@ ui <- fluidPage(
     tags$ol(
       tags$li("Save your responses as a CSV file so that the responses scored as 0 (leftmost response) to 4 (rightmost response)"),
       tags$li("Click 'Score Data' to compute the WASTED scores."),
-      tags$li("Download the results. The scores will be the same rows as in your CSV file")
+      tags$li("Download the results. The scores will be the same rows as in your CSV file with 0 being most fatigue/least energy and 100 as least fatigue/most energy")
     ),
     tags$hr(),
     p(tags$b("Note:"), "Questions need to be in the same order as the questionnaire in columns A (how often fatigued) to N (able to maintain energy levels)"),
